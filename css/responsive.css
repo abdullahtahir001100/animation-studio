@@ -1,0 +1,423 @@
+@media (max-width: 1024px) {
+    body #banner {
+        background: none;
+        padding-top: 95px !important;
+    }
+    body #banner .shape-1 {
+        display: block;
+    }
+    #sec_need .contain .col {
+        width: 47%;
+    }
+    .flexBox {
+        flex-wrap: wrap;
+    }
+    #sec_cta .contain .col2 {
+        padding-left: 0px;
+    }
+    #sec_choose .contain .col {
+        width: 31%;
+    }
+    #sec_price .contain .col {
+        width: 31%;
+    }
+    body #testimonials {
+        background-position: center !important;
+    }
+    #sec_contact .contain .col1::before {
+        right: -70px;
+    }
+    #sec-services .contain .flex .col {
+        margin: 14px;
+    }
+    #sec_cta .contain .col1 .inner {
+        width: 91%;
+    }
+    #sec_market .contain .flex .col {
+        margin: 11px;
+    }
+    #sec_proj .contain .flex .col {
+        margin: 11px;
+    }
+    #contact-sec .contain .col {
+        margin: 11px;
+    }
+    header nav {
+        right: 33px;
+    }
+    #sec_steps .contain .sec_heading {
+        width: 73%
+    }
+    #project_page .contain .inner {
+        width: 30%;
+    }
+    body .sq-field {
+        margin-top: 70px;
+    }
+    body .sq-field .total {
+        position: absolute;
+        top: -47px;
+        right: 128px;
+    }
+}
+
+@media (max-width: 991px) {
+    #banner .contain .flex .col h1 {
+        font-size: 36px;
+    }
+    body #banner .shape-1 {
+        width: 420px;
+    }
+    body #banner {
+        padding-top: 72px !important;
+    }
+    #sec_benefit .contain .flex .col1,
+    #sec_benefit .contain .flex .col2 {
+        width: 100%;
+    }
+    #sec_benefit .contain .flex .col2 {
+        padding-left: 0;
+        margin-top: 20px;
+    }
+    body #sec_benefit {
+        padding-top: 0;
+        padding-bottom: 7rem;
+    }
+    #sec_steps .contain .flex .inner .head {
+        top: -45px;
+    }
+    #sec_cta .contain .col1 .inner {
+        padding: 43px 20px;
+    }
+    #sec_choose .contain .col {
+        width: 46%;
+        margin: 15px;
+        margin-bottom: 20px;
+    }
+    #sec_choose .contain .col:last-child {
+        margin-bottom: 0px;
+    }
+    #sec_vid .flex {
+        flex-direction: column-reverse;
+    }
+    #sec_vid .flex .col2 {
+        width: 100%;
+    }
+    #sec_vid .flex .col1 {
+        width: 80%;
+        margin: 0 auto;
+        margin-top: 20px;
+    }
+    #sec_price .contain .col {
+        width: 47%;
+    }
+    footer .contain>.flexRow {
+        display: inline-table;
+    }
+    footer .contain>.flexRow>.col {
+        width: calc(100%/2);
+        display: inline-block;
+    }
+    #sec_contact .contain .col1::before {
+        right: -57px;
+    }
+    #sec-services .contain .flex .col {
+        width: 100%;
+    }
+    #sec-services .contain .sec_heading {
+        width: 78%;
+    }
+    #sec_market .contain .flex .col {
+        margin: 11px;
+        width: 47%;
+    }
+    #sec_market .contain .flex .col .inner .image {
+        padding-bottom: 40%;
+    }
+    #sec_proj .contain .flex .col {
+        width: 47%;
+    }
+    #contact-sec .contain .col {
+        width: 30%;
+    }
+    body #contact-us .shape {
+        position: absolute;
+        left: 0;
+        top: 55px;
+        /* width: 95%; */
+    }
+    #contact-us .contain .inner {
+        width: 75%;
+    }
+    #contact-sec .contain .col .inner {
+        margin-bottom: 0;
+    }
+    #payment-form .flexRow>.col {
+        width: 100% !important;
+    }
+    body .sq-field .total {
+        right: 44%;
+    }
+}
+
+@media (max-width: 768px) {
+    header .toggle {
+        display: flex;
+    }
+    [nav].active {
+        opacity: 1;
+        visibility: visible;
+    }
+    [nav] {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 0;
+        display: flex;
+        align-content: space-between;
+        flex-flow: column;
+        width: auto;
+        background: #00f;
+        margin: 0;
+        padding: 2rem 5rem;
+        border-top: 0.2rem solid #eee;
+        visibility: hidden;
+        opacity: 0;
+        overflow: auto;
+        z-index: 3;
+    }
+    header [nav] ul {
+        width: 100%;
+        flex-flow: wrap;
+        margin: auto 0;
+    }
+    header [nav] ul li {
+        width: 100%;
+        padding: 10px 0;
+        text-align: center;
+    }
+    body header nav ul>li:not(.btnLi)>a {
+        color: #fff;
+    }
+    header [nav] ul li a:before {
+        left: auto;
+    }
+    header [nav] ul li>.active:before {
+        left: auto;
+    }
+    header #cta li {
+        justify-content: center;
+    }
+    header [nav] ul li>.active:before {
+        left: auto;
+    }
+    header .topNav .colR {
+        width: 30%;
+    }
+    header .topNav .colL {
+        width: 70%;
+    }
+    header [nav] #cta {
+        margin: auto;
+    }
+    header .nav-item .dropdown-menu {
+        transition: unset !important;
+    }
+    header nav ul>li:not(.btnLi)>a {
+        color: #000;
+    }
+    #sec_steps .contain .flex .inner .head {
+        top: 20px;
+    }
+    #sec_steps .contain .col1 {
+        padding: 74px 30px;
+    }
+    #sec_steps .contain .col {
+        width: 100%;
+    }
+    #sec_choose .contain .col {
+        width: 45%;
+    }
+    #project_page .contain .inner {
+        width: 29%;
+    }
+}
+
+@media (max-width: 512px) {
+    #banner .contain .flex .col {
+        width: 100%;
+        padding-right: 0;
+    }
+    body #banner .shape-1 {
+        bottom: -141px;
+        top: unset;
+    }
+    #sec_benefit .contain .flex .col1,
+    #sec_benefit .contain .flex .col2 {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    #sec_benefit .contain .flex .col1 .inside {
+        width: 100%;
+    }
+    #sec_benefit .contain .flex .col1 .inside:nth-child(1) {
+        margin-top: 0;
+        margin-right: 0;
+    }
+    body #sec_benefit {
+        padding-top: 20rem;
+        padding-bottom: 0rem;
+    }
+    #sec_need .contain .col {
+        width: 100%;
+    }
+    #sec_cta .contain .col {
+        width: 100%;
+    }
+    #sec_cta .contain .col1 .inner {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    #sec_choose .contain .col {
+        width: 100%;
+        margin: 15px 0;
+    }
+    #sec_vid .flex .col1 {
+        width: 100%;
+    }
+    #sec_price .contain .sec_content {
+        width: 100%;
+    }
+    #sec_price .contain .col {
+        width: 100%;
+        margin: 10px 0;
+    }
+    #testimonials .contain .col1 {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    #testimonials .contain .col2 {
+        width: 100%;
+    }
+    body #testimonials {
+        padding-top: 0;
+        padding-bottom: 4rem!important;
+    }
+    #sec_contact {
+        padding-top: 0;
+    }
+    #sec_contact .contain .flex {
+        flex-direction: column-reverse;
+    }
+    #sec_contact .contain .col {
+        width: 100%;
+    }
+    body section {
+        position: relative;
+        padding: 5rem 0;
+    }
+    #sec_contact .contain .col2 {
+        padding-left: 0;
+        padding-bottom: 30px;
+    }
+    footer .contain>.flexRow>.col {
+        width: 100%;
+        padding-bottom: 20px;
+    }
+    #sec-about .contain .col {
+        width: 100%;
+    }
+    #sec-about .contain .col1 {
+        margin-bottom: 20px;
+    }
+    #sec-services .contain .sec_heading {
+        width: 100%;
+    }
+    #sec-services .contain .flex .col {
+        margin: 14px 0;
+    }
+    #sec_market .contain .sec_heading {
+        text-align: center;
+        width: 100%;
+    }
+    #sec_market .contain .flex .col {
+        margin: 11px 0;
+        width: 100%;
+    }
+    #project_page .nav-tabs {
+        border-bottom: none;
+        margin-bottom: 30px;
+        display: flex;
+        /* overflow-x: auto; */
+        width: 100%;
+        flex-flow: nowrap;
+        padding-bottom: 1rem;
+        white-space: nowrap;
+    }
+    #project_page .contain .inner {
+        width: 100%;
+        margin: 13px 0;
+    }
+    #contact-sec .contain .col {
+        width: 100%;
+        margin: 11px 0;
+    }
+    #contact-us .contain .sec_heading {
+        width: 100%;
+    }
+    #contact-us .contain .inner {
+        width: 100%;
+    }
+    body #sec_cta.space {
+        margin-bottom: 5rem;
+    }
+    #project_page .contain .nav-tabs {
+        margin-top: 21px;
+    }
+    #project_page .contain .sec_heading {
+        width: 100%;
+    }
+    body .checkList>li {
+        flex-direction: column;
+    }
+    body .checkList>li._head .pro_cart {
+        justify-content: center;
+    }
+    body .checkList>li .pro_cart,
+    body .checkList>li .qty_cart,
+    body .checkList>li .price_cart {
+        width: 100%;
+    }
+    body .checkList>li .qty_cart {
+        margin: 10px 0px;
+    }
+    #sec_choose .contain .flexBox {
+        margin-top: -2px;
+    }
+    #sec_benefit .cta .webBtn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    body .checkList>li .pro_cart {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+    }
+    body .checkList>li .pro_cart {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+    }
+    body .sq-field .total {
+        right: 38%;
+    }
+}
+
+@media (max-width: 375px) {}
+
+@media (max-width: 360px) {}
